@@ -10,6 +10,8 @@ Comprueba que has rellenado Nombre, Apellidos, Fecha de nacimiento y Provincia, 
 
 Congelar la suscripción cambia el estado del socio a Congelado. Puedes hacerlo desde el menú contextual de la tabla, seleccionando antes al socio.
 
+[formulario de alta](<Estadodelsocio.md>)
+
 ### ¿Cómo sé si un socio tiene domiciliación bancaria?
 
 Abre su ficha con **Ver ficha**. Si el campo IBAN muestra "No domiciliado", el socio no tiene cuenta domiciliada.
